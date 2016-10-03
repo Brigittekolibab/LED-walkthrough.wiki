@@ -1,3 +1,5 @@
+![](https://github.com/Brigittekolibab/LED-walkthrough/blob/master/Raspberry_Pi_3_Model_B.png?raw=true)
+
 Welcome to the LED-walkthrough wiki!
 
 Setting up the raspberry pi!
