@@ -7,12 +7,14 @@ Open the red box ( with the raspberry on it!) be very careful not to lose the mi
 Open the two yellow boxes to find the cords and the battery
 There are long thin rainbow wires in the box, those are the jump wires. Some of those can connect directly to the raspberry pie. 
 Opened the white box with the clear case inside. 
+
+
 START TO BUILD:
-Break the clear case into 3 different pieces. There is a hinge on one side of the clear box where you can slip the raspberry pi board underneath- it will click in, and should fit very well. 
+Break the clear case into 3 different pieces. First insert the raspberry pi board underneath into the side of the case with all of the circular holes by sliding it underneath a small plastic tab- it will click in, and should fit very well. 
 Now the clear cover must go on top of the raspberry pi board, rotate it correctly so there the usb slots and micro SD slots align. 
 There are two black spots on the raspberry pi that are not covered. The first is the CPU and it generates a lot of heat. That needs a heat sink to cover it. Find the white heat sink (Small Square with ridges) and remove the white sticker from the back of the heat sink then place it on the black square ridge side up. Then find the second black spot and smaller heat sink- remove the sticker and put them together.
 Then the final part of the case gets added on.
-Find the T cobbler. You can use the T cobbler with the bread board- placing it exactly in the middle. 
+Find the T cobbler( the black T-shape object). You can use the T cobbler with the bread board- placing it exactly in the middle. 
 Now find the ribbon and slip it in the top of the T-cobbler.
 Place the other side of the ribbon in the raspberry pi
 
