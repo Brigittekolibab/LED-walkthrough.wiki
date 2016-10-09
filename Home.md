@@ -2,11 +2,11 @@
 
 Welcome to the LED-walkthrough wiki!
 
-Objective:
+**Objective**:
 
 The project objective is that how to set up the raspberry pi. After that, we need to download the code and input to the raspberry pi. Finally, we should be allow to see the LED light is twinkling. 
   
-Setup procedure:
+**Setup procedure**:
 
 Setting up the raspberry pi!
 Open the red box ( with the raspberry on it!) be very careful not to lose the micro SD card inside..
@@ -39,7 +39,7 @@ Since we have a 9v battery and know we have a 2.2v light we can use an equation 
 Place the positive side of the resistor in the red positive trail (referencing the T-cobbler 5v+) then place negative side of the resistor in a horizontal row. All of that horizontal row is the same point. Place the longer side of the LED which is the positive in the same row of the bread boards as the negative side of the resistor. Then place the shorter (negative side) of the leg of the LED into a different row of the breadboard. Then place a jump cable in the same row as the negative side of the LED, and place that jump cable into the negative blue trail of the bread board to complete the circuit.
 The jump cable does not have a negative or positive, it just moves the 
 
-Components needed:
+**Components needed**:
 
 For this project, you will need the following components:
 * Resistor
@@ -55,7 +55,7 @@ The softwares you need to download are:
 * Raspberry pi image file
 * SD writer
 
-Summary:
+**Summary**:
 
 This process is about how to successfully establish the raspberry pi. Also, it have to input the code or program into this device. 
 
