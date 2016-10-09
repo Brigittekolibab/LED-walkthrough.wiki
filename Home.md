@@ -3,9 +3,11 @@
 Welcome to the LED-walkthrough wiki!
 
 Objective:
+
 The project objective is that how to set up the raspberry pi. After that, we need to download the code and input to the raspberry pi. Finally, we should be allow to see the LED light is twinkling. 
   
 Setup procedure:
+
 Setting up the raspberry pi!
 Open the red box ( with the raspberry on it!) be very careful not to lose the micro SD card inside..
 Open the two yellow boxes to find the cords and the battery
@@ -38,6 +40,7 @@ Place the positive side of the resistor in the red positive trail (referencing t
 The jump cable does not have a negative or positive, it just moves the 
 
 Components needed:
+
 For this project, you will need the following components:
 * Resistor
 * Circuit board
@@ -45,6 +48,7 @@ For this project, you will need the following components:
 * LED
 * SD card
 * Micro USB Cable
+
 The softwares you need to download are:
 * Github desktop
 * SD Formatter
@@ -52,6 +56,7 @@ The softwares you need to download are:
 * SD writer
 
 Summary:
+
 This process is about how to successfully establish the raspberry pi. Also, it have to input the code or program into this device. 
 
 
