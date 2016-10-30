@@ -5,9 +5,13 @@ The objective of this project is to successfully set up tusecurewireless for you
 2.Components.
 
 Serial to USB cable
+
 Raspberry Pi
+
 SD card
+
 Software:
+
 Windows XP or Mac OS PL2303 drivers (www.adafriut.com/product/954)
 
 3.Setup procedure.
