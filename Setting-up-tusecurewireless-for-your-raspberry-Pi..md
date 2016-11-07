@@ -19,11 +19,17 @@ Windows XP or Mac OS PL2303 drivers (www.adafriut.com/product/954)
 Setting up tusecurewireless for your raspberry Pi:
 
 -The first step is go to www.adafriut.com/product/954, 
+
 -download driver, which is called MacOS PL2303 drivers. 
+
 -Then, click on the black apple, so you can check your Mac machine system that makes sure you have 10.9 to 10.11. 
+
 -Once you click on this file that in your folder, you will see the PKG file, and double click this file.
+
 -The next step is you need to do administration password allow the system to install the software and do the installation that you have to restart the machine. 
+
 -After that, it shows that registering updated components that take a little while. For check whether your driver is installed correctly, you can plug the USB driver into the port on your Mac machine and you can click the black apple and then click on about this Mac. 
+
 -Next, click the system report, and click the USB on the hardware section. 
 You will see a category of USB 2.0, which means you have successfully installed the drivers for USB to serial cable. 
 
